@@ -64,6 +64,7 @@ src="https://www.facebook.com/tr?id=4448511308735447&ev=PageView&noscript=1"
   </header>
 
   <main>
+
     <!-- ============ HERO ============ -->
     <section class="hero" id="home" aria-labelledby="heroTitle">
       <div class="container hero-grid">
@@ -88,6 +89,53 @@ src="https://www.facebook.com/tr?id=4448511308735447&ev=PageView&noscript=1"
         </figure>
       </div>
     </section>
+
+
+ <section class="section section-tint order" id="order" aria-labelledby="orderTitle">
+      <div class="container order-wrap">
+        <section class="easy-order-card" aria-label="Easy order form">
+          <div class="easy-order-head">
+            <h2 class="easy-order-title ur" id="orderTitle" lang="ur" dir="rtl">آرڈر فارم</h2>
+            <p class="en" lang="en">Order Form</p>
+            <p class="easy-order-subtitle ur" lang="ur" dir="rtl">درج ذیل فارم کو درست معلومات کے ساتھ مکمل کریں۔</p>
+            <p class="easy-order-price">Rs. 2,199 <span class="ur" lang="ur" dir="rtl">+ مفت ڈیلیوری</span></p>
+          </div>
+
+          <form class="easy-order-form" id="easyOrderForm">
+            <label for="easyFullNameInput"><span class="ur" lang="ur" dir="rtl">آپ کا نام</span> <small class="en">Your Name</small></label>
+            <input id="easyFullNameInput" type="text" placeholder="نام" autocomplete="name" required />
+
+            <label for="easyPhoneInput"><span class="ur" lang="ur" dir="rtl">فون نمبر</span> <small class="en">Phone Number</small></label>
+            <input id="easyPhoneInput" type="tel" placeholder="03XXXXXXXXX" autocomplete="tel" required />
+
+            <label for="easyAddressInput"><span class="ur" lang="ur" dir="rtl">مکمل پتہ</span> <small class="en">Street Address</small></label>
+            <input id="easyAddressInput" type="text" placeholder="گھر نمبر، گلی نمبر، علاقہ، قریبی نشان،صوبہ"
+              autocomplete="street-address" required />
+
+            <label for="easyCityInput"><span class="ur" lang="ur" dir="rtl">شہر</span> <small class="en">City</small></label>
+            <input id="easyCityInput" type="text" placeholder="شہر" autocomplete="address-level2" required />
+
+            <div class="product-quantity">
+              <label for="qtyInput"><span class="ur" lang="ur" dir="rtl">مقدار</span> <small class="en">Product Quantity</small></label>
+              <div class="quantity-selector">
+                <button type="button" id="minusBtn" aria-label="Decrease quantity">−</button>
+                <input type="number" id="qtyInput" value="1" min="1" max="99" aria-label="Product quantity" required />
+                <button type="button" id="plusBtn" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+
+            <button class="easy-submit-btn" id="easySubmitBtn" type="submit">Submit Order</button>
+          </form>
+
+          <ul class="order-notes">
+            <li class="ur" lang="ur" dir="rtl">براہِ کرم ایک ہی بار فارم بھریں تاکہ آپ کا آرڈر جلدی پراسیس ہو۔</li>
+            <li class="ur" lang="ur" dir="rtl">اپنا مکمل ایڈریس درست لکھیں؛ نامکمل ایڈریس پر پارسل ڈیلیور نہیں کیا جائے گا۔</li>
+            <li class="ur" lang="ur" dir="rtl">براہِ کرم صرف ضرورت کی صورت میں آرڈر کریں اور فضول یا ٹیسٹ آرڈرز سے پرہیز کریں۔</li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
 
     <!-- ============ ABOUT ============ -->
     <section class="section" id="about" aria-labelledby="aboutTitle">
@@ -133,9 +181,9 @@ src="https://www.facebook.com/tr?id=4448511308735447&ev=PageView&noscript=1"
             <div class="gallery-slider" id="gallerySlider" aria-label="Product image slider">
               <img class="gallery-slide is-active" src="./myimages/five.png" alt="Power Of Men Plus product bottle" width="465" height="842" decoding="async" />
               <img class="gallery-slide gallery-slide-photo" src="./myimages/optimized/bottle-scene.webp" alt="Power Of Men Plus bottle on a wooden table" width="1000" height="1000" loading="lazy" decoding="async" />
-              <img class="gallery-slide gallery-slide-photo" src="./myimages/optimized/lifestyle-one.webp" alt="Man holding the Power Of Men Plus bottle" width="1000" height="1000" loading="lazy" decoding="async" />
-              <img class="gallery-slide gallery-slide-photo" src="./myimages/optimized/lifestyle-two.webp" alt="Power Of Men Plus bottle on a bedside table" width="1000" height="1000" loading="lazy" decoding="async" />
-              <img class="gallery-slide gallery-slide-photo" src="./myimages/four.png" alt="Power Of Men Plus bottle on a bedside table" width="1000" height="1000" loading="lazy" decoding="async" />
+              <img class="gallery-slide gallery-slide-photo" src="./myimages/one_updated.png" alt="Man holding the Power Of Men Plus bottle" width="1000" height="1000" loading="lazy" decoding="async" />
+              <img class="gallery-slide gallery-slide-photo" src="./myimages/two_updated.png" alt="Power Of Men Plus bottle on a bedside table" width="1000" height="1000" loading="lazy" decoding="async" />
+              <img class="gallery-slide gallery-slide-photo" src="./myimages/four_updated.png" alt="Power Of Men Plus bottle on a bedside table" width="1000" height="1000" loading="lazy" decoding="async" />
               <img class="gallery-slide gallery-slide-photo" src="./myimages/Black_Pure_Herb_Power_Booster_Ad.png" alt="Power Of Men Plus bottle on a bedside table" width="1000" height="1000" loading="lazy" decoding="async" />
               
               <button class="gallery-nav gallery-nav-prev" id="galleryPrevBtn" type="button" aria-label="Previous image">❮</button>
@@ -206,19 +254,19 @@ src="https://www.facebook.com/tr?id=4448511308735447&ev=PageView&noscript=1"
 
 
 
-          <div class="label-block">
+          <!-- <div class="label-block">
           <div class="section-head">
             <h3 class="ur" lang="ur" dir="rtl">پروفیسر ڈاکٹر محمد عارف خان کی رہنمائی</h3>
             <h3 class="ur" lang="ur" dir="rtl" style="color: #5f678a;">صحت کو بحال کریں، نفس کی کمزوری کا علاج کریں اور زندگی میں توانائی برقرار رکھیں۔</h3>
             <p class="en" lang="en" >Expert Medical Guidance</p>
           </div>
-          <figure class="label-fig">
+          <figure class="label-fig"> -->
             <!-- <a href="./myimages/WhatsApp_Image_2026-10-17_at_9_17_28_PM.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size product label"> -->
-              <img src="./myimages/urdu_health_poster_1055x1491.png" alt="Power Of Men Plus product label with supplement facts" width="1600" height="800" loading="lazy" decoding="async" />
-            </a>
+              <!-- <img src="./myimages/urdu_health_poster_1055x1491.png" alt="Power Of Men Plus product label with supplement facts" width="1600" height="800" loading="lazy" decoding="async" />
+            </a> -->
             <!-- <figcaption class="ur" lang="ur" dir="rtl">تصویر پر کلک کر کے لیبل کو بڑے سائز میں دیکھیں۔</figcaption> -->
-          </figure>
-        </div>
+          <!-- </figure>
+        </div> -->
 
 
 
@@ -378,7 +426,7 @@ src="https://www.facebook.com/tr?id=4448511308735447&ev=PageView&noscript=1"
     </section>
 
     <!-- ============ ORDER ============ -->
-    <section class="section section-tint order" id="order" aria-labelledby="orderTitle">
+    <!-- <section class="section section-tint order" id="order" aria-labelledby="orderTitle">
       <div class="container order-wrap">
         <section class="easy-order-card" aria-label="Easy order form">
           <div class="easy-order-head">
@@ -421,7 +469,7 @@ src="https://www.facebook.com/tr?id=4448511308735447&ev=PageView&noscript=1"
           </ul>
         </section>
       </div>
-    </section>
+    </section> -->
 
     <!-- ============ CONTACT ============ -->
     <section class="section section-navy contact" id="contact" aria-labelledby="contactTitle">
