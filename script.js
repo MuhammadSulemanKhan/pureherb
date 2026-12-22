@@ -48,7 +48,7 @@ let shippingFormSubmitted = false;
 let easyFormSubmitted = false;
 let eidNoticeAutoCloseTimerId;
 
-const unitPrice = 1999;
+const unitPrice = 2199;
 
 function formatPKR(value) {
   return `Rs.${value.toLocaleString('en-PK')}.00`;
